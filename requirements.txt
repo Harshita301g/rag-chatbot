@@ -1,0 +1,8 @@
+sentence-transformers
+numpy
+pypdf
+python-docx
+streamlit
+anthropic
+requests
+python-dotenv

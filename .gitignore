@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+index/*
+!index/.gitkeep
+documents/*
+!documents/sample_*

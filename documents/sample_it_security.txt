@@ -1,0 +1,17 @@
+IT Security Guidelines
+
+Passwords must be at least 14 characters long and must be unique for every work system.
+Use the company password manager; storing passwords in browsers or spreadsheets is not allowed.
+Multi-factor authentication is mandatory for email, the VPN and the code repository.
+
+Laptops must have full-disk encryption enabled and lock automatically after five minutes of
+inactivity. Report a lost or stolen device to the security team within one hour by emailing
+security@acme.example or calling the 24/7 hotline at extension 9911.
+
+Do not install unapproved software. Request new tools through the IT service desk, which
+reviews each request within three business days. Phishing emails should be forwarded to
+phishing@acme.example and then deleted. Never share verification codes with anyone,
+including people who claim to work for IT.
+
+Customer data may only be stored on company-approved systems. Copying customer data to
+personal devices or personal cloud storage is a policy violation and may lead to disciplinary action.
